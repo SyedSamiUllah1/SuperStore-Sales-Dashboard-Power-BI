@@ -9,7 +9,7 @@ An interactive **Power BI Sales Dashboard** built using the Super Store dataset 
 ## 📷 Dashboard Preview
 
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](Dashboard.png)
 
 ---
 
